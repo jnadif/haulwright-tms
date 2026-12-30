@@ -2,6 +2,8 @@
 
 An interactive prototype of a transportation management system for freight carriers and dispatchers, covering a load's life from rate confirmation to paid.
 
+**Live demo:** https://jnadif.github.io/haulwright-tms/
+
 It is a front-end prototype only. All data is mock data held in memory, and every change resets when the page reloads.
 
 ## Run it
