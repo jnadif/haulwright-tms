@@ -31,7 +31,7 @@ export const BROKERS = {
   echo: { broker: 'Echo Global Logistics', brokerMc: 'MC-511639' },
   rxo: { broker: 'RXO', brokerMc: 'MC-175953' },
   jbh: { broker: 'J.B. Hunt 360', brokerMc: 'MC-135797' },
-  landstar: { broker: 'Landstar Ranger', brokerMc: 'MC-166960' },
+  landstar: { broker: 'Landstar Ranger', brokerMc: 'MC-178439' },
   uber: { broker: 'Uber Freight', brokerMc: 'MC-987790' },
 };
 
