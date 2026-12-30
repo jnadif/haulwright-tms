@@ -6,7 +6,7 @@ const SAMPLES = [
   {
     file: 'TQL_RateConfirmation_29918472.pdf',
     fields: {
-      broker: 'Total Quality Logistics', brokerMc: 'MC-411443', ref: '29918472',
+      broker: 'Total Quality Logistics', brokerMc: 'MC-322572', ref: '29918472',
       pickupFacility: 'Tidewater Cold Storage', pickupCity: 'Chesapeake', pickupState: 'VA', pickupAt: at(1, 8, 0),
       deliveryFacility: 'Buckeye Grocers DC #4', deliveryCity: 'Columbus', deliveryState: 'OH', deliveryAt: at(2, 6, 30),
       commodity: 'Frozen poultry (reefer -10°F)', weight: 41280, linehaul: 1540, miles: 562,
@@ -17,13 +17,13 @@ const SAMPLES = [
   {
     file: 'Echo_LoadTender_60421553.pdf',
     fields: {
-      broker: 'Echo Global Logistics', brokerMc: 'MC-393504', ref: 'ECH-60421553',
+      broker: 'Echo Global Logistics', brokerMc: 'MC-511639', ref: 'ECH-60421553',
       pickupFacility: 'Susquehanna Crossdock', pickupCity: 'Harrisburg', pickupState: 'PA', pickupAt: at(1, 10, 0),
       deliveryFacility: 'Triad Retail Consolidation Center', deliveryCity: 'Greensboro', deliveryState: 'NC', deliveryAt: at(2, 7, 0),
       commodity: 'Consumer paper goods', weight: 29850, linehaul: 1040, miles: 385,
     },
     conf: { broker: 99, brokerMc: 97, ref: 99, pickupFacility: 93, pickupAt: 96, deliveryFacility: 97, deliveryAt: 95, commodity: 86, weight: 98, linehaul: 99, miles: 84 },
-    address: ['600 W Chicago Ave, Suite 725, Chicago, IL 60654', 'Carrier support 800-354-7993'],
+    address: ['600 W Chicago Ave, Suite 200, Chicago, IL 60654', 'Carrier support 800-354-7993'],
   },
   {
     file: 'Coyote_RateCon_CY-22880146.pdf',

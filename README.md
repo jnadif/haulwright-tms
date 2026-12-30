@@ -41,7 +41,7 @@ Rendered inside a phone frame, for one driver at a time.
 
 - **Rate con parsing.** No file is read or uploaded. Any file you choose is treated as one of three built-in sample rate cons.
 - **Document scanning, invoices and factoring packets.** These are on-screen mock-ups; no PDFs are produced and nothing is sent anywhere.
-- **Data.** The carrier, drivers and facilities are invented. Broker names are real companies, but their MC numbers have not been verified.
+- **Data.** The carrier, drivers and facilities are invented. Broker names are real companies; their MC numbers were checked against FMCSA SAFER records on 2026-12-30. The loads, references and rates attributed to them are fictional.
 - **IFTA tax rates.** Approximate diesel rates, for illustration. Do not use them for filing.
 - **Dates.** Seed data is generated relative to the current date so the board always looks current.
 

@@ -25,11 +25,11 @@ export const CARRIER = {
 };
 
 export const BROKERS = {
-  tql: { broker: 'Total Quality Logistics', brokerMc: 'MC-411443' },
+  tql: { broker: 'Total Quality Logistics', brokerMc: 'MC-322572' },
   chr: { broker: 'C.H. Robinson', brokerMc: 'MC-384859' },
   coyote: { broker: 'Coyote Logistics', brokerMc: 'MC-561135' },
-  echo: { broker: 'Echo Global Logistics', brokerMc: 'MC-393504' },
-  rxo: { broker: 'RXO', brokerMc: 'MC-322572' },
+  echo: { broker: 'Echo Global Logistics', brokerMc: 'MC-511639' },
+  rxo: { broker: 'RXO', brokerMc: 'MC-175953' },
   jbh: { broker: 'J.B. Hunt 360', brokerMc: 'MC-135797' },
   landstar: { broker: 'Landstar Ranger', brokerMc: 'MC-166960' },
   uber: { broker: 'Uber Freight', brokerMc: 'MC-987790' },
